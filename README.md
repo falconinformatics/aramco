@@ -72,6 +72,12 @@ Errors:
 All explanations live in `src/python/data.py`. To cover a new function or
 module, add an entry to `FUNCTIONS` or `MODULES` there; no code changes are needed.
 
+## Credits
+
+Author: Zabiullah Khan, Syeda Zoya, Juveria Talha, Insiya Maryam, Raju Kumar Allam, Sasi Kumar A
+
+Maintainer: Falcon Informatics
+
 ## License
 
 To be decided.
