@@ -7,6 +7,18 @@ Made by Falcon Informatics.
 Version 0.0.1 (pre-alpha). No third-party dependencies, no network access,
 Python 3.9 or newer.
 
+## Project status
+
+This project is under active development by Falcon Informatics. Version 0.0.1
+is the first public release: it deliberately covers a small set of the
+built-in functions and standard library modules beginners meet first, so we
+can get the format right before growing it.
+
+We plan to cover more built-in functions and more standard library modules in
+upcoming releases. Because the API is still pre-alpha, details may change
+between early versions. Feedback and suggestions for what to cover next are
+welcome through the [issue tracker](https://github.com/falconinformatics/python/issues).
+
 ## Install
 
 ```
