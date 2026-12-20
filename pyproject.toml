@@ -9,7 +9,15 @@ description = "Plain-English explanations of Python built-in functions and stand
 readme = "README.md"
 requires-python = ">=3.9"
 license = "LicenseRef-TBD"
-authors = [{ name = "Falcon Informatics" }]
+authors = [
+    { name = "Zabiullah Khan" },
+    { name = "Syeda Zoya" },
+    { name = "Juveria Talha" },
+    { name = "Insiya Maryam" },
+    { name = "Raju Kumar Allam" },
+    { name = "Sasi Kumar A" },
+]
+maintainers = [{ name = "Falcon Informatics" }]
 keywords = ["education", "beginners", "builtins", "learning"]
 classifiers = [
     "Development Status :: 2 - Pre-Alpha",
